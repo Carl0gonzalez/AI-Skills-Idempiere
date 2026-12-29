@@ -12,6 +12,26 @@ Reusable skills for iDempiere plugin development, data modeling, testing, docume
 
 [Opt-in iDempiere harness](codex/harness/README.md) and [local security review](shared/idempiere-security-review/SKILL.md). Merge the [AGENTS.md principles](codex/AGENTS.template.md) without replacing existing instructions. Gitleaks and Semgrep run locally; CodeQL/Codex Security are targeted audits, without Jenkins or remote monitoring.
 
+## Choose the right pack
+
+| Need | Repository or skill |
+|---|---|
+| General development (web, mobile, backend, frontend, integrations) | [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development) |
+| OSGi plugins, AD dictionary, ZK, migrations and core contributions | This repository: select the matching release and relevant skills |
+| Final readiness review of a website or portal (not a routine ERP change) | [web-release-gate](https://github.com/Carl0gonzalez/AI-Skills-Development/tree/main/skills/web-release-gate) |
+| Security-sensitive change within iDempiere | [idempiere-security-review](shared/idempiere-security-review/SKILL.md) |
+
+Both packs can coexist; select one layer for each responsibility. Prefer the platform-specific workflow, then add a general one only if it handles a distinct task. Use specialists or Superpowers proportionately, without duplicating planning, review or tests. A final web readiness check never deploys automatically.
+
+**Local Codex quick start** (from this checkout root, Python 3.11+):
+
+```bash
+python3 codex/install.py
+python3 codex/install.py --apply
+```
+
+The installer links four shared skills and renders two personal agents; it does not install every versioned set or activate the harness automatically. Copy only the required directories from the real release. Use the four-role harness project installer as documented in its [guide](codex/harness/README.md).
+
 ## Organization
 
 | Directory | Entries | Scope |

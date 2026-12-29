@@ -68,3 +68,10 @@ CodeGraph no estaba instalado al incorporar este paquete. Su skill/MCP se pospon
 El runner de integración y los analizadores heurísticos del ZIP no se incorporan como ejecutables activos: el proyecto debe conservar sus pruebas/CI y linters reales. Se aprovecharon sus criterios útiles en las instrucciones de diseño/QA. No se han configurado servicios de tickets ni probado APIs remotas: las skills prefieren conectores disponibles y exigen documentación del proveedor antes de un fallback de API. No se instala `harness-target` porque no hay una integración REST concreta que lo necesite.
 
 Hooks globales, sincronización automática Git/KB, delegación de hooks de subrepos, reglas de emojis y bloqueos globales de documentación quedaron excluidos.
+
+
+## Integración con los dos packs
+
+Este paquete aporta coordinación general, lectura de tickets, QA en navegador y revisión del estado de entregas. [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development) complementa el flujo con seis skills técnicas agnósticas: arquitectura, backend, frontend, calidad, seguridad y revisión final web. No requiere reinstalar los seis roles ni duplicar la planificación. Para cambios iDempiere se usa la skill específica de la versión de [AI-Skills-Idempiere](https://github.com/Carl0gonzalez/AI-Skills-Idempiere).
+
+Ejemplo: una aplicación web nueva puede combinar `desarrollo-flujo` con `software-architecture`, la skill de implementación y `software-quality-gate`. `web-release-gate` se usa únicamente al preparar la publicación o al pedir la revisión final, jamás para despliegues automáticos. Superpowers y Build Web Apps se utilizan sólo si aportan una tarea distinta; no son dependencias del instalador.

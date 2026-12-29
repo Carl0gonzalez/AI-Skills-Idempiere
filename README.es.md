@@ -12,6 +12,26 @@ Skills reutilizables para desarrollo de plugins iDempiere, modelado, pruebas, do
 
 [Harness iDempiere bajo solicitud](codex/harness/README.md) y [revisión local de seguridad](shared/idempiere-security-review/SKILL.md). Las [pautas AGENTS.md](codex/AGENTS.template.md) se integran sin sobrescribir las instrucciones existentes. Gitleaks y Semgrep se ejecutan localmente; CodeQL/Codex Security quedan como auditorías específicas, sin Jenkins ni monitorización remota.
 
+## Cuándo utilizar cada repositorio
+
+| Necesidad | Repositorio o skill |
+|---|---|
+| Desarrollo general (web, móvil, backend, frontend, integraciones) | [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development) |
+| Plugins OSGi, diccionario AD, ZK, migraciones y contribuciones al core | Este repositorio: elegir versión y skills pertinentes |
+| Revisión final para publicar una web o portal (no un cambio rutinario del ERP) | [web-release-gate](https://github.com/Carl0gonzalez/AI-Skills-Development/tree/main/skills/web-release-gate) |
+| Cambio de seguridad dentro de iDempiere | [idempiere-security-review](shared/idempiere-security-review/SKILL.md) |
+
+Los dos packs pueden coexistir; selecciona una sola capa para cada responsabilidad. Primero la skill específica de la plataforma, después la general sólo si aporta una tarea distinta. Usa especialistas o Superpowers de forma proporcional, sin duplicar planificación, revisión o pruebas. La revisión final web nunca publica de forma automática.
+
+**Inicio local en Codex** (desde la raíz de este checkout, Python 3.11+):
+
+```bash
+python3 codex/install.py
+python3 codex/install.py --apply
+```
+
+El instalador enlaza cuatro skills compartidas y renderiza dos agentes personales; no instala las cinco colecciones versionadas ni activa el harness automáticamente. Copia sólo las carpetas necesarias de la release real. Para el harness de cuatro perfiles, usa su instalador por worktree en el [manual](codex/harness/README.md).
+
 ## Organización
 
 | Carpeta | Entradas | Alcance |

@@ -57,10 +57,17 @@ La ejecución del piloto por Codex CLI rechazó GPT-6.2 Sol con `model_not_in_ac
 
 Para cambios críticos se integra la skill compartida `idempiere-security-review`: validaciones de aislamiento, SQL, roles, REST, 2Packs y transacciones; controles positivos y negativos antes de un commit autorizado. El control Gitleaks/Semgrep es local y se ejecuta explícitamente; no instala hooks, no modifica Jenkins ni despliega. La activación del harness sigue siendo bajo solicitud. Para auditorías profundas, la skill documenta Codex Security local y CodeQL condicionado a disponibilidad/licencia.
 
-Instalar la skill una sola vez mediante el enlace local (si no existe otro registro):
+Registrar las cuatro skills personales, incluida la de seguridad, desde la raíz del repositorio (el instalador comprueba colisiones y no sobrescribe registros):
 
 ```bash
 python3 codex/install.py --apply
 ```
 
 Los worktrees que conservan un harness anterior no se sobrescriben automáticamente: actualizar sus dos archivos (skill y perfil de revisión) solo tras verificar que coinciden con la versión anterior y que no contienen personalizaciones.
+
+
+## Límites y uso con el pack general
+
+El harness sigue siendo exclusivo de tareas iDempiere que justifican coordinación explícita; no se carga para un cambio pequeño ni se ejecuta junto a toda la metodología Superpowers de forma redundante. Si el proyecto es agnóstico de iDempiere, utiliza el [pack AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). Si se va a publicar una web o portal, su `web-release-gate` consume la evidencia de pruebas y seguridad de este harness; no lo sustituye ni activa despliegues.
+
+Desde la raíz de este repositorio, verifica el instalador con `python3 -m unittest discover -s codex/harness/tests -v`. La inspección de perfiles no certifica que el cliente pueda ejecutar cada modelo; comprobar descubrimiento y ejecución real en el proyecto objetivo.

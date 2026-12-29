@@ -23,3 +23,7 @@ Quince workflows para arquitectura, calidad, seguridad, entornos, tareas y compo
 | [idempiere-wlistbox-custom-editor](idempiere-wlistbox-custom-editor/SKILL.md) | Personalizar editores y presentación de columnas WListbox existentes. |
 
 Consultar [catálogo del repo](../README.es.md) y [selección de versiones](../docs/VERSIONING.es.md).
+
+## Uso combinado
+
+Estas skills no son un pipeline obligatorio. Selecciona arquitectura, modelo, calidad y seguridad sólo según el cambio; usa los controles locales de [seguridad](idempiere-security-review/references/local-tools.md) sin Jenkins, hooks, publicación de informes o despliegues automáticos. Para paquetes agnósticos de lenguaje y revisión final de publicaciones web, consulta [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). La verificación de iDempiere prevalece sobre la general para AD, OSGi y permisos del ERP.

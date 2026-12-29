@@ -33,3 +33,7 @@ Copy the selected skill directories, including their resources, into the project
 Check the actual release APIs, scaffold and build before applying a workflow. See [version selection](../docs/VERSIONING.md) and the [repository catalog](../README.md).
 
 iDempiere 14 targets development sources. Verify the source revision and a compatible builder; do not infer Docker tags from the version number.
+
+## Verification and workflow selection
+
+For a normal change, use the relevant skill from this release and its tests. Changes to permissions, company/organization scope, SQL, REST, credentials, sensitive data or critical transactions also warrant [idempiere-security-review](../shared/idempiere-security-review/SKILL.md) and local checks; that shared skill is not duplicated in the 15-entry set. The [harness](../codex/harness/README.md) is opt-in. For a standalone web app or a portal’s final publication review, use [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). Do not mix other release APIs, use production data as tests, or publish just because a review finishes.

@@ -33,3 +33,7 @@ Copiar las carpetas seleccionadas con todos sus recursos a la biblioteca del pro
 Revisar APIs, scaffold y build antes de aplicar un workflow. Consultar [selección de versiones](../docs/VERSIONING.es.md) y [catálogo del repo](../README.es.md).
 
 iDempiere 14 se orienta a fuentes de desarrollo. Verificar el commit y un builder compatible; no deducir tags Docker del número de versión.
+
+## Verificación y selección de workflows
+
+Para un cambio normal usa la skill técnica de esta release y sus pruebas correspondientes. Si toca permisos, compañía/organización, SQL, REST, credenciales, datos sensibles o transacciones críticas, añade [idempiere-security-review](../shared/idempiere-security-review/SKILL.md) y controles locales; la skill es compartida y no se duplica en la colección de 15. El [harness](../codex/harness/README.md) se ejecuta sólo bajo solicitud. Para una web independiente o la revisión final de publicación de un portal, usa [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). No mezcles reglas de otra release, no uses datos de producción como prueba y no publiques por el solo hecho de terminar una revisión.

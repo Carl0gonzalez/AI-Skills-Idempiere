@@ -23,3 +23,7 @@ Fifteen workflows for architecture, quality, security, environments, task manage
 | [idempiere-wlistbox-custom-editor](idempiere-wlistbox-custom-editor/SKILL.md) | Customize existing WListbox column editors/display behavior. |
 
 See the [repository catalog](../README.md) and [version selection](../docs/VERSIONING.md).
+
+## Combined use
+
+These skills are not a mandatory pipeline. Select architecture, model, quality and security according to the change; use [local security controls](idempiere-security-review/references/local-tools.md) without Jenkins, hooks, report uploads or automatic deployments. For language-agnostic development and final web publication reviews, see [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). iDempiere verification takes precedence over general guidance for AD, OSGi and ERP permissions.

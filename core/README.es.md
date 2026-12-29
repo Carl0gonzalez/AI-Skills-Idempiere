@@ -14,6 +14,10 @@ Siete workflows para contribuciones al core de iDempiere. Leer primero AGENTS.md
 | [idempiere-pr-review](idempiere-pr-review/SKILL.md) | Revisar por etapas y probar integración en un worktree aislado. |
 | [idempiere-jira-tickets](idempiere-jira-tickets/SKILL.md) | Redactar bugs/features reproducibles y reportes privados de seguridad. |
 
+## Selección y seguridad
+
+Los cambios del core deben conservar las reglas de contribución y los entornos de prueba de la rama objetivo. Usa [idempiere-security-review](../shared/idempiere-security-review/SKILL.md) para revisar límites de acceso y datos, y [idempiere-unit-tests](idempiere-unit-tests/SKILL.md) para regresiones reproducibles. Los hallazgos de seguridad se mantienen privados según la política del proyecto; no publicar una PR o un ticket automáticamente. El [pack general](https://github.com/Carl0gonzalez/AI-Skills-Development) complementa proyectos que no dependen del core, sin reemplazar estos workflows.
+
 ## Helper de revisión de PR
 
 La skill de PR incluye un helper de worktrees aislados. Preserva el checkout original y rechaza limpieza cuando hay trabajo adicional en el worktree. Requisitos: Git 2.31+, Bash 3.2+ e identidad Git local configurada; Windows usa Git Bash. Leer la skill antes de ejecutar el helper. Consultar [política core](CORE_POLICY.md).

@@ -31,3 +31,7 @@ Model design, technical design and review are copies of shared skills; edit `sha
 Copy the selected skill directories, including their resources, into the project's skill library. Use one version copy per skill name. Add relevant [shared skills](../shared/README.md); use [core guidance](../core/README.md) for core contributions under the target checkout's rules.
 
 Check the actual release APIs, scaffold and build before applying a workflow. See [version selection](../docs/VERSIONING.md) and the [repository catalog](../README.md).
+
+## Verification and workflow selection
+
+For a normal change, use the relevant skill from this release and its tests. Changes to permissions, company/organization scope, SQL, REST, credentials, sensitive data or critical transactions also warrant [idempiere-security-review](../shared/idempiere-security-review/SKILL.md) and local checks; that shared skill is not duplicated in the 15-entry set. The [harness](../codex/harness/README.md) is opt-in. For a standalone web app or a portal’s final publication review, use [AI-Skills-Development](https://github.com/Carl0gonzalez/AI-Skills-Development). Do not mix other release APIs, use production data as tests, or publish just because a review finishes.
