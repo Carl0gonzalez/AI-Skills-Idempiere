@@ -27,12 +27,12 @@ python3 codex/install.py --apply
 
 El primer comando muestra el plan. El segundo crea:
 
-- Tres enlaces en `~/.agents/skills/` hacia las skills de `shared/`.
+- Cuatro enlaces en `~/.agents/skills/` hacia las skills de `shared/`.
 - Dos archivos TOML en `~/.codex/agents/`, con rutas absolutas a esas reglas.
 
 La instalación es personal para los proyectos de esta máquina. No modifica `config.toml`, modelos, permisos, instrucciones globales ni otros proyectos. No sincroniza otra máquina. Mantén este repositorio en su ubicación; moverlo rompe las rutas. Antes de moverlo, desinstala y vuelve a instalar desde el destino.
 
-El instalador rechaza conflictos sin sobrescribir archivos; detecta también estas tres skills en la ubicación histórica `~/.codex/skills/`. No inspecciona todas las copias de todos los proyectos. Si un proyecto ya incluye una skill con el mismo nombre, selecciona una sola fuente o invoca la ruta canónica explícitamente. No asumas que Codex fusiona copias.
+El instalador rechaza conflictos sin sobrescribir archivos; detecta también estas cuatro skills en la ubicación histórica `~/.codex/skills/`. No inspecciona todas las copias de todos los proyectos. Si un proyecto ya incluye una skill con el mismo nombre, selecciona una sola fuente o invoca la ruta canónica explícitamente. No asumas que Codex fusiona copias.
 
 Las skills enlazadas reflejan cambios locales inmediatamente. Los TOML son copias: ante una actualización que produzca conflicto, compara la copia instalada con la plantilla, conserva personalizaciones y reemplázala sólo tras revisión. El instalador no fuerza actualizaciones.
 
@@ -163,3 +163,10 @@ El sincronizador copia archivos presentes en la fuente; no elimina recursos obso
 - Pendientes: descubrimiento nativo de los roles en un chat nuevo, evaluación funcional con un proyecto y medición comparativa de tokens/tiempo. No se han probado builds, bases de datos ni compatibilidad runtime de iDempiere con este piloto.
 
 No se añade un arnés externo ni llamadas API. Reconsiderarlo cuando sea necesario programar lotes reproducibles, integrar CI o recoger métricas automáticamente. Antes debe existir una tarea medible y estable que justifique ese mantenimiento.
+
+## Actualización de seguridad (29 de diciembre de 2026)
+
+- La cuarta skill registrada por el instalador es [idempiere-security-review](../shared/idempiere-security-review/SKILL.md); las tres skills de diseño y migración mantienen sus copias versionadas.
+- Las [pautas de código](AGENTS.template.md) son optativas como plantilla; fusionarlas con las instrucciones existentes sin reemplazarlas. No se modifica AGENTS.md desde el instalador.
+- El [harness de proyecto](harness/README.md) ya dispone de cuatro perfiles y se activa de forma explícita sólo cuando el riesgo justifica la coordinación. Los cambios críticos incluyen regresión y revisión de seguridad antes de un commit autorizado.
+- [Gitleaks, Semgrep y CodeQL local](../shared/idempiere-security-review/references/local-tools.md): instalación y comprobaciones reproducibles; no se publican hallazgos ni se habilitan Jenkins, hooks o monitorización remota.

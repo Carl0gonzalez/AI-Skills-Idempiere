@@ -8,7 +8,8 @@ import sys
 import tomllib
 
 REPO = Path(__file__).resolve().parents[1]
-SKILLS = ("idempiere-model-designer", "idempiere-plugin-designer", "idempiere-migration-review")
+SKILLS = ("idempiere-model-designer", "idempiere-plugin-designer", "idempiere-migration-review",
+          "idempiere-security-review")
 
 
 def plan(home):

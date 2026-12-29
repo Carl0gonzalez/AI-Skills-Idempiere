@@ -6,7 +6,7 @@
 
 == Organización ==
 
-Conjuntos objetivo: iDempiere 8, 10, 12, 13 y 14, con 15 skills cada uno. Workflows comunes: 14. Workflows core: 7. Total: 96 entradas y 33 nombres distintos. iDempiere 14 se orienta a fuentes de desarrollo.
+Conjuntos objetivo: iDempiere 8, 10, 12, 13 y 14, con 15 skills cada uno. Workflows comunes: 15. Workflows core: 7. Total: 97 entradas y 34 nombres distintos. iDempiere 14 se orienta a fuentes de desarrollo.
 
 == Skills de plugins ==
 
@@ -52,6 +52,8 @@ Conjuntos objetivo: iDempiere 8, 10, 12, 13 y 14, con 15 skills cada uno. Workfl
 | <code>idempiere-architecture-patterns</code> || Elegir el mecanismo compatible más simple y distinguir core, plugin y entorno.
 |-
 | <code>idempiere-plugin-quality-gate</code> || Coordinar ejecución de pruebas, cobertura y evidencia de calidad.
+|-
+| <code>idempiere-security-review</code> || Auditar aislamiento, permisos, credenciales, SQL y REST en local.
 |-
 | <code>crear-entornos-idempiere-envrc</code> || Crear y revisar entornos direnv aislados con comprobaciones estáticas.
 |-

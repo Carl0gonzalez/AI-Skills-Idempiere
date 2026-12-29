@@ -1,0 +1,57 @@
+rules:
+  - id: idempiere-java-dynamic-query
+    languages: [java]
+    severity: WARNING
+    message: Revisar SQL o WHERE dinámico; parametrizar valores no confiables y validar el alcance.
+    pattern-either:
+      - pattern: new Query($CTX, $TABLE, $A + $B, $TRX)
+      - pattern: DB.prepareStatement($A + $B, ...)
+      - pattern: DB.executeUpdate($A + $B, ...)
+      - pattern: DB.getSQLValue($TRX, $A + $B, ...)
+      - pattern: DB.getSQLValueString($TRX, $A + $B, ...)
+  - id: idempiere-java-process-exec
+    languages: [java]
+    severity: WARNING
+    message: Revisar ejecución de proceso externo y validación de argumentos.
+    pattern-either:
+      - pattern: Runtime.getRuntime().exec(...)
+      - pattern: new ProcessBuilder(...)
+  - id: idempiere-java-tls-override
+    languages: [java]
+    severity: WARNING
+    message: Revisar si se desactiva o debilita la verificación de TLS.
+    pattern-either:
+      - pattern: HttpsURLConnection.setDefaultHostnameVerifier(...)
+      - pattern: HttpsURLConnection.setDefaultSSLSocketFactory(...)
+      - pattern: $CONNECTION.setHostnameVerifier(...)
+  - id: idempiere-java-partial-commit
+    languages: [java]
+    severity: INFO
+    message: Revisar el dueño de la transacción y que no haya commits parciales.
+    pattern-either:
+      - pattern: $T.commitEx()
+      - pattern: $T.commit()
+  - id: idempiere-java-sensitive-literal
+    languages: [java]
+    severity: ERROR
+    message: Posible credencial literal; validar sin exponer el valor.
+    patterns:
+      - pattern: String $NAME = "$VALUE";
+      - metavariable-regex:
+          metavariable: $NAME
+          regex: '(?i).*(password|passwd|secret|api_?key|token).*'
+      - metavariable-regex:
+          metavariable: $VALUE
+          regex: '^.{4,}$'
+  - id: idempiere-java-sensitive-map-literal
+    languages: [java]
+    severity: ERROR
+    message: Posible credencial literal en un mapa; validar sin exponer el valor.
+    patterns:
+      - pattern: $OBJ.put("$KEY", "$VALUE")
+      - metavariable-regex:
+          metavariable: $KEY
+          regex: '(?i).*(password|passwd|secret|api_?key|token).*'
+      - metavariable-regex:
+          metavariable: $VALUE
+          regex: '^.{4,}$'

@@ -2,7 +2,7 @@
 
 **Español** | [English](README.md)
 
-Catorce workflows para arquitectura, calidad, entornos, tareas y componentes especializados. Revisar la release objetivo y APIs disponibles antes de utilizarlos.
+Quince workflows para arquitectura, calidad, seguridad, entornos, tareas y componentes especializados. Revisar la release objetivo y APIs disponibles antes de utilizarlos.
 
 | Skill | Propósito |
 |---|---|
@@ -11,6 +11,7 @@ Catorce workflows para arquitectura, calidad, entornos, tareas y componentes esp
 | [idempiere-plugin-designer](idempiere-plugin-designer/SKILL.md) | Traducir requisitos funcionales a diseños Java/OSGi mínimos. |
 | [idempiere-architecture-patterns](idempiere-architecture-patterns/SKILL.md) | Elegir el mecanismo compatible más simple y distinguir core, plugin y entorno. |
 | [idempiere-plugin-quality-gate](idempiere-plugin-quality-gate/SKILL.md) | Coordinar ejecución de pruebas, cobertura y evidencia de calidad. |
+| [idempiere-security-review](idempiere-security-review/SKILL.md) | Auditar aislamiento, permisos, credenciales, SQL, REST, 2Packs y transacciones con controles locales. |
 | [crear-entornos-idempiere-envrc](crear-entornos-idempiere-envrc/SKILL.md) | Crear y revisar entornos direnv aislados con comprobaciones estáticas. |
 | [documentar-entornos-idempiere-envrc](documentar-entornos-idempiere-envrc/SKILL.md) | Documentar el contrato operativo del .envrc real. |
 | [gestionar-tareas](gestionar-tareas/SKILL.md) | Mantener un registro de tareas existente cuando se solicita explícitamente. |

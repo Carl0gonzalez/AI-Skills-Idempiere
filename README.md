@@ -10,6 +10,8 @@ Reusable skills for iDempiere plugin development, data modeling, testing, docume
 
 [Development workflows for Codex](codex/my-harness-codex/README.md) provides seven general-purpose skills and six optional roles. [Scope, verification and recovery](docs/RESPALDO-CODEX.md).
 
+[Opt-in iDempiere harness](codex/harness/README.md) and [local security review](shared/idempiere-security-review/SKILL.md). Merge the [AGENTS.md principles](codex/AGENTS.template.md) without replacing existing instructions. Gitleaks and Semgrep run locally; CodeQL/Codex Security are targeted audits, without Jenkins or remote monitoring.
+
 ## Organization
 
 | Directory | Entries | Scope |
@@ -19,10 +21,10 @@ Reusable skills for iDempiere plugin development, data modeling, testing, docume
 | [idempiere-12](idempiere-12/README.md) | 15 | iDempiere 12 |
 | [idempiere-13](idempiere-13/README.md) | 15 | iDempiere 13 |
 | [idempiere-14](idempiere-14/README.md) | 15 | iDempiere 14 development |
-| [shared](shared/README.md) | 14 | Common workflows |
+| [shared](shared/README.md) | 15 | Common workflows |
 | [core](core/README.md) | 7 | Core contributions |
 
-**96 entries and 33 distinct skill names.** Each versioned set contains the same 15 workflow names.
+**97 entries and 34 distinct skill names.** Each versioned set contains the same 15 workflow names.
 
 ## Plugin skills
 
@@ -52,6 +54,7 @@ Model design, technical design and review link to their shared source; other ent
 |---|---|
 | [idempiere-architecture-patterns](shared/idempiere-architecture-patterns/SKILL.md) | Choose the smallest compatible mechanism and distinguish core, plugin and environment. |
 | [idempiere-plugin-quality-gate](shared/idempiere-plugin-quality-gate/SKILL.md) | Coordinate test execution, coverage and honest quality evidence. |
+| [idempiere-security-review](shared/idempiere-security-review/SKILL.md) | Audit tenant isolation, permissions, credentials, SQL, REST, 2Packs and transactions using local checks. |
 | [crear-entornos-idempiere-envrc](shared/crear-entornos-idempiere-envrc/SKILL.md) | Create and review isolated direnv environments with static checks. |
 | [documentar-entornos-idempiere-envrc](shared/documentar-entornos-idempiere-envrc/SKILL.md) | Document the operational contract of an actual .envrc. |
 | [gestionar-tareas](shared/gestionar-tareas/SKILL.md) | Maintain an existing task registry when explicitly requested. |

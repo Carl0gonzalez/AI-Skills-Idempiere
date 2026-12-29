@@ -1,0 +1,6 @@
+interface:
+  display_name: "Harness iDempiere"
+  short_description: "Orquestación iDempiere bajo solicitud"
+  default_prompt: "Usa $idempiere-harness para orquestar esta tarea de iDempiere."
+policy:
+  allow_implicit_invocation: false

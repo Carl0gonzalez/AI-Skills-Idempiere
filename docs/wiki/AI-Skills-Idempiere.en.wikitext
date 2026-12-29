@@ -6,7 +6,7 @@
 
 == Organization ==
 
-Target sets: iDempiere 8, 10, 12, 13 and 14, each containing 15 skills. Shared workflows: 14. Core workflows: 7. Total: 96 entries and 33 distinct names. iDempiere 14 targets development sources.
+Target sets: iDempiere 8, 10, 12, 13 and 14, each containing 15 skills. Shared workflows: 15. Core workflows: 7. Total: 97 entries and 34 distinct names. iDempiere 14 targets development sources.
 
 == Plugin skills ==
 
@@ -52,6 +52,8 @@ Target sets: iDempiere 8, 10, 12, 13 and 14, each containing 15 skills. Shared w
 | <code>idempiere-architecture-patterns</code> || Choose the smallest compatible mechanism and distinguish core, plugin and environment.
 |-
 | <code>idempiere-plugin-quality-gate</code> || Coordinate test execution, coverage and honest quality evidence.
+|-
+| <code>idempiere-security-review</code> || Audit tenant isolation, permissions, credentials, SQL and REST locally.
 |-
 | <code>crear-entornos-idempiere-envrc</code> || Create and review isolated direnv environments with static checks.
 |-

@@ -13,10 +13,10 @@ Skills reutilizables para desarrollo de plugins iDempiere, modelado, pruebas, do
 | [idempiere-12](../../idempiere-12/README.es.md) | 15 | iDempiere 12 |
 | [idempiere-13](../../idempiere-13/README.es.md) | 15 | iDempiere 13 |
 | [idempiere-14](../../idempiere-14/README.es.md) | 15 | iDempiere 14 en desarrollo |
-| [shared](../../shared/README.es.md) | 14 | Workflows comunes |
+| [shared](../../shared/README.es.md) | 15 | Workflows comunes |
 | [core](../../core/README.es.md) | 7 | Contribuciones al core |
 
-**96 entradas y 33 nombres distintos.** Cada conjunto versionado contiene los mismos 15 nombres de workflow.
+**97 entradas y 34 nombres distintos.** Cada conjunto versionado contiene los mismos 15 nombres de workflow.
 
 ## Skills de plugins
 
@@ -46,6 +46,7 @@ Los enlaces anteriores apuntan al conjunto iDempiere 14. Seleccionar la carpeta 
 |---|---|
 | [idempiere-architecture-patterns](../../shared/idempiere-architecture-patterns/SKILL.md) | Elegir el mecanismo compatible más simple y distinguir core, plugin y entorno. |
 | [idempiere-plugin-quality-gate](../../shared/idempiere-plugin-quality-gate/SKILL.md) | Coordinar ejecución de pruebas, cobertura y evidencia de calidad. |
+| [idempiere-security-review](../../shared/idempiere-security-review/SKILL.md) | Auditar aislamiento, permisos, credenciales, SQL, REST, 2Packs y transacciones con controles locales. |
 | [crear-entornos-idempiere-envrc](../../shared/crear-entornos-idempiere-envrc/SKILL.md) | Crear y revisar entornos direnv aislados con comprobaciones estáticas. |
 | [documentar-entornos-idempiere-envrc](../../shared/documentar-entornos-idempiere-envrc/SKILL.md) | Documentar el contrato operativo del .envrc real. |
 | [gestionar-tareas](../../shared/gestionar-tareas/SKILL.md) | Mantener un registro de tareas existente cuando se solicita explícitamente. |
