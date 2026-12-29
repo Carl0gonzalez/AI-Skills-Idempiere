@@ -1,5 +1,7 @@
 # iDempiere Skills Repository
 
+![AI Skills for iDempiere: 97 entries, 34 skills — Architecture, quality and security](docs/assets/ai-skills-idempiere-banner.png)
+
 **English** | [Español](README.es.md)
 
 Reusable skills for iDempiere plugin development, data modeling, testing, documentation, environments and core contributions.
