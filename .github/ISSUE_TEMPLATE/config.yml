@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security policy and private vulnerability reporting
+    url: https://github.com/Carl0gonzalez/AI-Skills-Idempiere/security/policy
+    about: Follow the reporting instructions; do not post vulnerability details or secrets in public issues.
+  - name: Upstream iDempiere contributions
+    url: https://docs.idempiere.org/docs/basic-development/contributing-to-core/contributing-to-idempiere
+    about: Report or propose changes to iDempiere core through its official community process.

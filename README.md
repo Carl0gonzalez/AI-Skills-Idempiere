@@ -123,6 +123,13 @@ Skill revisions are maintained through Git history. See [version selection](docs
 - [Wiki source files](docs/wiki/README.md).
 - [Sources](docs/SOURCES.md).
 
+## Community
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Accessibility](ACCESSIBILITY.md)
+
 ## Maintenance
 
 Keep skill names and activation criteria specific. Reuse existing workflows before adding another skill. Keep required resources inside the skill directory. Review affected version copies when changing shared behavior and update the English/Spanish catalogs together.

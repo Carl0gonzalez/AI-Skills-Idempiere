@@ -123,6 +123,13 @@ Las revisiones de las skills se mantienen mediante el historial Git. Consultar [
 - [Fuentes de la wiki](docs/wiki/README.es.md).
 - [Procedencia](docs/SOURCES.md).
 
+## Comunidad
+
+- [Cómo contribuir](CONTRIBUTING.md)
+- [Código de conducta](CODE_OF_CONDUCT.md)
+- [Política de seguridad](SECURITY.md)
+- [Accesibilidad](ACCESSIBILITY.md)
+
 ## Mantenimiento
 
 Mantener nombres y criterios de activación específicos. Reutilizar workflows antes de crear otra skill. Conservar los recursos necesarios dentro de su carpeta. Revisar copias afectadas cuando cambia un comportamiento común y actualizar ambos idiomas del catálogo.
