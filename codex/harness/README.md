@@ -28,7 +28,7 @@ La vista previa es el modo por defecto. Se detiene si encuentra una ruta incompa
 
 Prueba de descubrimiento sin modificar el proyecto:
 
-> Usa $idempiere-harness en modo piloto: delega una lectura a cds-idp-triaje y otra a cds-idp-diseno. Identifica release, Java y qué pruebas usarías. No edites ni compiles. Devuelve el estado observado de ambos agentes.
+> Usa $idempiere-harness en modo piloto: delega una lectura a idp-triaje y otra a idp-diseno. Identifica release, Java y qué pruebas usarías. No edites ni compiles. Devuelve el estado observado de ambos agentes.
 
 Después prueba una tarea pequeña y real:
 
@@ -63,7 +63,7 @@ Registrar las cuatro skills personales, incluida la de seguridad, desde la raíz
 python3 codex/install.py --apply
 ```
 
-Los worktrees que conservan un harness anterior no se sobrescriben automáticamente: actualizar sus dos archivos (skill y perfil de revisión) solo tras verificar que coinciden con la versión anterior y que no contienen personalizaciones.
+Los worktrees que conservan un harness anterior no se sobrescriben automáticamente. Los perfiles actuales tienen nombres neutrales `idp-*`; para actualizar una instalación existente, revisa los perfiles y la skill instalados, conserva cualquier personalización, retira las copias de la versión anterior únicamente si son idénticas a sus fuentes y ejecuta de nuevo la vista previa del instalador. No mezcles el lanzador de una versión con los perfiles de otra.
 
 
 ## Límites y uso con el pack general

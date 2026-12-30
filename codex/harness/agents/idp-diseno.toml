@@ -1,4 +1,4 @@
-name = "cds-idp-diseno"
+name = "idp-diseno"
 description = "Entrega un diseño mínimo, alternativas descartadas y criterios de aceptación"
 model = "gpt-5.6-sol"
 model_reasoning_effort = "high"

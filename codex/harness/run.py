@@ -17,7 +17,7 @@ def command(worktree, prompt, write=False, json_output=False, *, sol_model=None,
     if json_output:
         args.append("--json")
     for suffix in ROLES:
-        role = "cds-idp-" + suffix
+        role = "idp-" + suffix
         profile = root / ".codex/agents" / (role + ".toml")
         if not profile.is_file() or not profile.resolve().is_relative_to(root):
             raise ValueError(f"Falta el perfil local: {profile}")

@@ -57,7 +57,7 @@ A table mapping database/code technical names to the functional labels visible i
 | Technical name | Functional label |
 |---|---|
 | E.g., `A_Asset` | Asset |
-| E.g., `CDS_A_AssetClassifier_ID` | Asset classifier |
+| E.g., `XX_AssetClassifier_ID` | Asset classifier |
 
 ## 4. Prerequisites and Packages
 - List dictionary packages (`2pack.zip`) to import.

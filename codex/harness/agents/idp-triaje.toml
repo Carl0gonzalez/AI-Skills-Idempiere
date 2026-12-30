@@ -1,4 +1,4 @@
-name = "cds-idp-triaje"
+name = "idp-triaje"
 description = "Localiza evidencia puntual de release, dependencias, archivos y comandos de prueba"
 model = "gpt-5.6-luna"
 model_reasoning_effort = "low"

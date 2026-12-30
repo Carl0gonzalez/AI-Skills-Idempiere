@@ -39,11 +39,10 @@ Use this skill for pages listed in `Category:Available Plugins`. Use `idempiere-
 
 ## Naming and Category
 
-- For Casa del Software repositories using the established family, use `Plugin: CDSoftware <Functional Name>`.
+- Use `Plugin: <Public Plugin Name>`; include a project-family or maintainer prefix only when supported by existing public naming conventions.
 - Preserve an existing valid wiki title when normalizing an already published page unless the user asks to rename it.
 - Use spaces and reader-facing words in the title; do not expose the Java bundle ID as the page title unless that is the established public name.
-- End Casa del Software pages with `[[Category:Available Plugins|CDSoftware <Functional Name>]]` so they sort under `C`.
-- For other maintainers, use `[[Category:Available Plugins|<sort key>]]` with the public plugin name as the sort key.
+- End plugin pages with `[[Category:Available Plugins|<sort key>]]`, using the verified public plugin name or established category sort key.
 
 ## Standard Page Structure
 

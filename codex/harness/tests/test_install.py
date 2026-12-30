@@ -1,5 +1,6 @@
 from pathlib import Path
 import subprocess
+import runpy
 import sys
 import tempfile
 import unittest
@@ -26,6 +27,20 @@ class Installation(unittest.TestCase):
         policy = self.repo / ".agents/skills/idempiere-harness/agents/openai.yaml"
         self.assertIn("allow_implicit_invocation: false", policy.read_text())
         self.assertIn("Ya instalado", self.run_installer("--apply").stdout)
+
+    def test_neutral_profiles_and_runner(self):
+        result = self.run_installer("--apply")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        roles = {"idp-triaje", "idp-diseno", "idp-ejecucion", "idp-revision"}
+        profiles = self.repo / ".codex/agents"
+        self.assertEqual({p.stem for p in profiles.glob("*.toml")}, roles)
+        skill = (self.repo / ".agents/skills/idempiere-harness/SKILL.md").read_text()
+        command = runpy.run_path(str(INSTALL.with_name("run.py")))["command"]
+        args = command(self.repo, "Test without executing Codex")
+        for role in roles:
+            self.assertIn(role, skill)
+            self.assertTrue(any(arg.startswith(f"agents.{role}.config_file=") for arg in args))
+        self.assertEqual(args[args.index("--sandbox") + 1], "read-only")
 
     def test_refuses_conflict_before_writing(self):
         dst = self.repo / ".agents/skills/idempiere-harness/SKILL.md"
