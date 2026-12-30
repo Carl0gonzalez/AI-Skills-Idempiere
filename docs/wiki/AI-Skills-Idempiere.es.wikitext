@@ -76,6 +76,8 @@ Conjuntos objetivo: iDempiere 8, 10, 12, 13 y 14, con 15 skills cada uno. Workfl
 
 == Skills de contribución al core ==
 
+'''Origen y atribución.''' Estas siete skills de contribución al core son adaptaciones de las instrucciones del [https://github.com/idempiere/idempiere repositorio oficial de iDempiere] ([https://github.com/idempiere/idempiere/blob/75ad26081a1745ab64831567861ad8f9f6f78d36/AGENTS.md AGENTS.md] y [https://github.com/idempiere/idempiere/tree/75ad26081a1745ab64831567861ad8f9f6f78d36/.agents/skills .agents/skills] en el commit de referencia <code>75ad260</code>) y de las guías oficiales [https://docs.idempiere.org/docs/basic-development/contributing-to-core/contributing-to-idempiere Contributing to iDempiere] y [https://docs.idempiere.org/docs/basic-development/contributing-to-core/using-ai-agents Using AI Agents], mantenidas en el [https://github.com/idempiere/idempiere.github.io repositorio de documentación de iDempiere]. El crédito corresponde al proyecto iDempiere y sus colaboradores. Este pack de mantenimiento independiente adapta esos workflows; no es una distribución oficial de iDempiere ni sustituye las instrucciones oficiales del checkout objetivo.
+
 {| class="wikitable"
 ! Skill !! Propósito
 |-

@@ -76,6 +76,8 @@ Target sets: iDempiere 8, 10, 12, 13 and 14, each containing 15 skills. Shared w
 
 == Core contribution skills ==
 
+'''Origin and attribution.''' These seven core contribution skills are adaptations of the [https://github.com/idempiere/idempiere official iDempiere core repository] instructions ([https://github.com/idempiere/idempiere/blob/75ad26081a1745ab64831567861ad8f9f6f78d36/AGENTS.md AGENTS.md] and [https://github.com/idempiere/idempiere/tree/75ad26081a1745ab64831567861ad8f9f6f78d36/.agents/skills .agents/skills] at reference commit <code>75ad260</code>) and the official [https://docs.idempiere.org/docs/basic-development/contributing-to-core/contributing-to-idempiere contribution guide] and [https://docs.idempiere.org/docs/basic-development/contributing-to-core/using-ai-agents Using AI Agents] documentation, maintained in the [https://github.com/idempiere/idempiere.github.io iDempiere documentation repository]. Credit belongs to the iDempiere project and its contributors. This independently maintained pack adapts those workflows; it is not an official iDempiere distribution and does not replace the target checkout’s upstream instructions.
+
 {| class="wikitable"
 ! Skill !! Purpose
 |-

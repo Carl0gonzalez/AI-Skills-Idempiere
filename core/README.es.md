@@ -4,6 +4,8 @@
 
 Siete workflows para contribuciones al core de iDempiere. Leer primero AGENTS.md, skills locales y documentación oficial del checkout objetivo. Las políticas core no se aplican automáticamente a plugins privados.
 
+**Origen y atribución.** Estas siete skills de contribución al core son adaptaciones de las instrucciones del [repositorio oficial de iDempiere](https://github.com/idempiere/idempiere) ([AGENTS.md](https://github.com/idempiere/idempiere/blob/75ad26081a1745ab64831567861ad8f9f6f78d36/AGENTS.md) y [.agents/skills](https://github.com/idempiere/idempiere/tree/75ad26081a1745ab64831567861ad8f9f6f78d36/.agents/skills) en el commit de referencia `75ad260`) y de las guías oficiales [Contributing to iDempiere](https://docs.idempiere.org/docs/basic-development/contributing-to-core/contributing-to-idempiere) y [Using AI Agents](https://docs.idempiere.org/docs/basic-development/contributing-to-core/using-ai-agents), mantenidas en el [repositorio de documentación de iDempiere](https://github.com/idempiere/idempiere.github.io). El crédito corresponde al proyecto iDempiere y sus colaboradores. Este pack de mantenimiento independiente adapta esos workflows; no es una distribución oficial de iDempiere ni sustituye las instrucciones oficiales del checkout objetivo.
+
 | Skill | Propósito |
 |---|---|
 | [idempiere-contribution-workflow](idempiere-contribution-workflow/SKILL.md) | Preparar ramas vinculadas a Jira, commits focalizados, documentación y PR. |

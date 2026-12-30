@@ -59,6 +59,8 @@ The links above point to the iDempiere 14 set. Select the directory matching the
 
 ## Core contribution skills
 
+**Origin and attribution.** These seven core contribution skills are adaptations of the [official iDempiere core repository](https://github.com/idempiere/idempiere) instructions ([AGENTS.md](https://github.com/idempiere/idempiere/blob/75ad26081a1745ab64831567861ad8f9f6f78d36/AGENTS.md) and [.agents/skills](https://github.com/idempiere/idempiere/tree/75ad26081a1745ab64831567861ad8f9f6f78d36/.agents/skills) at reference commit `75ad260`) and the official [contribution guide](https://docs.idempiere.org/docs/basic-development/contributing-to-core/contributing-to-idempiere) and [Using AI Agents](https://docs.idempiere.org/docs/basic-development/contributing-to-core/using-ai-agents) documentation, maintained in the [iDempiere documentation repository](https://github.com/idempiere/idempiere.github.io). Credit belongs to the iDempiere project and its contributors. This independently maintained pack adapts those workflows; it is not an official iDempiere distribution and does not replace the target checkout’s upstream instructions.
+
 | Skill | Purpose |
 |---|---|
 | [idempiere-contribution-workflow](../../core/idempiere-contribution-workflow/SKILL.md) | Prepare Jira-linked branches, focused commits, documentation and PRs. |
